@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T11:17:19.133187+00:00",
+  "lastUpdated": "2026-11-29T11:25:06.530961+00:00",
   "totalJobs": 113,
   "sources": [
     "Anthropic",
@@ -8,6 +8,47 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "company": "Truelogic Software",
+      "position": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "postedAt": "2026-11-28T01:40:41+00:00",
+      "tags": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "company": "GitLab",
+      "position": "Data Scientist, Enterprise Analytics",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "postedAt": "2026-11-27T23:40:34+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-founding-engineer-3y-health-1138213",
       "company": "3Y Health",
@@ -168,41 +209,6 @@
       "tags": [
         "Rust",
         "Go"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-lifecycle-marketing-manager-lifeforce-1138144",
-      "company": "Lifeforce",
-      "position": "Lifecycle Marketing Manager",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Employment type: Full-time Experience: 4+ years Reports to: Chris Stella, VP Growth About Lifeforce We are in the early stages of a generational shift in how people approach their health. No longer satisfied with the reactive, fragmented care offered by the traditional healthcare system, millions...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
-      "postedAt": "2026-11-25T13:40:34+00:00",
-      "tags": [
-        "React"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-paid-media-specialist-kinsta-1138126",
-      "company": "Kinsta",
-      "position": "Paid Media Specialist",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms. We're motivated by excellent quality and proud to have received a 97% satisfaction rating from our customers. That's because, to...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-kinsta-1138126",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-paid-media-specialist-kinsta-1138126",
-      "postedAt": "2026-11-25T10:40:30+00:00",
-      "tags": [
-        "JavaScript",
-        "AWS"
       ],
       "companyIcon": ""
     },
