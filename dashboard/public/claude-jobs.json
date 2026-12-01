@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30T12:51:52.818474+00:00",
-  "totalJobs": 112,
+  "lastUpdated": "2026-12-01T20:19:18.809764+00:00",
+  "totalJobs": 115,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,60 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "hn-50720429",
+      "company": "Applied. Claude Code is my main build tool: I built a job",
+      "position": "Software Engineer",
+      "location": "On-site",
+      "remote": false,
+      "salary": "",
+      "description": "Applied. Claude Code is my main build tool: I built a job-application pipeline as a custom harness on the Claude Code CLI, with deterministic eval gates on every output (138 tests), plus a Claude Code skill that builds my case files. Closest to your insurer example: an eval layer for agents that...",
+      "applyUrl": "https://news.ycombinator.com/item?id=50720429",
+      "source": "HackerNews",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50720429",
+      "postedAt": "2026-12-01T20:15:19+00:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "hn-50717006",
+      "company": "Provectus",
+      "position": "Senior Forward Deployed AI Architect",
+      "location": "New York, NY; open to NYC metro, NJ, CT, Philadelphia area",
+      "remote": false,
+      "salary": "$180k-$250k",
+      "description": "Provectus is an AI/ML consultancy (founded 2010) that builds production AI systems for banks, insurers, and health systems. We're a Preferred Partner in Anthropic's Claude Partner Network and an AWS Premier Tier Services Partner. You embed with the client's team, learn how the work is actually...",
+      "applyUrl": "https://news.ycombinator.com/item?id=50717006",
+      "source": "HackerNews",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50717006",
+      "postedAt": "2026-12-01T16:25:56+00:00",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "AWS",
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-principal-ai-architect-oleole-travoom-1138353",
+      "company": "Travoom",
+      "position": "Principal AI Architect â OleOle",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Company Description Company Description OleOle is building a global social network and messaging platform for football fans. Our mission is to create a single global community where supporters can follow their club and country, connect with other fans, message and call each other, follow live...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353",
+      "postedAt": "2026-11-30T01:40:44+00:00",
+      "tags": [
+        "Python"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
       "company": "Truelogic Software",
@@ -325,6 +379,26 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "wwr-sezzle-senior-data-engineer-credit-reporting",
+      "company": "Sezzle",
+      "position": "Senior Data Engineer, Credit Reporting",
+      "location": "Remote",
+      "remote": true,
+      "salary": "$4,500 - $6,000",
+      "description": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $4,500 - $6,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+      "postedAt": "2026-11-11T17:01:11+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "companyIcon": ""
     },
     {
       "id": "anth-5473198008",
@@ -744,24 +818,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "wwr-zoominfo-technologies-llc-principal-product-management-growth",
-      "company": "ZoomInfo Technologies LLC",
-      "position": "Principal Product Management, Growth",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Remote ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
-      "postedAt": "2026-11-01T07:30:53+00:00",
-      "tags": [
-        "Rust",
-        "Cursor"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5464493008",
@@ -1395,8 +1451,8 @@
       "id": "anth-5369102008",
       "company": "Anthropic",
       "position": "Engineering Manager, Labs",
-      "location": "San Francisco, CA | New York City, NY",
-      "remote": false,
+      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York C",
+      "remote": true,
       "salary": "",
       "description": "At Anthropic, we're building AI systems that are safe, beneficial, and transformative. Our mission is to develop AI that benefits humanity, and we believe the most powerful capabilities emerge when we thoughtfully bridge the gap between research breakthroughs and real-world applications. Anthropic...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5369102008",
@@ -1853,8 +1909,8 @@
       "id": "anth-5391062008",
       "company": "Anthropic",
       "position": "AI Outcomes Manager, Financial Services",
-      "location": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
-      "remote": false,
+      "location": "Austin, TX | Remote-Friendly, United States; Chicago, IL; San Francisco, CA | Se",
+      "remote": true,
       "salary": "",
       "description": "Join Anthropic's Customer Success team as an AI Outcome Manager in a high-impact role driving AI adoption across our Financial Services segment. As an AI Outcome Manager for FSI, you'll be the strategic partner and a trusted advisor to our most complex customers with a portfolio spanning Banking,...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391062008",
