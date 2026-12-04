@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-03T01:29:47.597044+00:00",
-  "totalJobs": 114,
+  "lastUpdated": "2026-12-04T03:51:26.501388+00:00",
+  "totalJobs": 113,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -9,22 +9,111 @@
   ],
   "jobs": [
     {
-      "id": "hn-50734973",
-      "company": "Scorecard",
-      "position": "Software Engineer",
-      "location": "San Francisco",
+      "id": "hn-50745427",
+      "company": "WorldReplica",
+      "position": "Senior Platform Engineer",
+      "location": "Zurich, Switzerland",
       "remote": false,
-      "salary": "$175K–$250K",
-      "description": "Scorecard builds simulation environments and reward models that AI labs and enterprises use to train and evaluate their agents. It's the same discipline that made self-driving cars work, applied to LLM agents. We're a small team with 7-figure revenue and enterprise customers, backed by Kindred...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50734973",
+      "salary": "",
+      "description": "We're an AI-first company in Zurich building an always-on AI strategy companion for boards and executives. It keeps a digital twin of their company connected to what's happening in geopolitics, regulation and markets, with AI agents working in the background, so they can make better strategic...",
+      "applyUrl": "https://news.ycombinator.com/item?id=50745427",
       "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50734973",
-      "postedAt": "2026-12-02T19:55:31+00:00",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50745427",
+      "postedAt": "2026-12-03T13:36:15+00:00",
+      "tags": [
+        "Python",
+        "AWS",
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "anth-5498624008",
+      "company": "Anthropic",
+      "position": "AI Outcomes Manager, Life Sciences",
+      "location": "Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York ",
+      "remote": false,
+      "salary": "",
+      "description": "Join Anthropic's Customer Success team as an AI Outcomes Manager in a high-impact role driving AI adoption across our Healthcare and Life Sciences segment. As an AI Outcomes Manager for HCLS, you'll be the strategic partner and a trusted advisor to our most complex customers with a portfolio...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5498624008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5498624008",
+      "postedAt": "2026-12-02T21:46:04-05:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "rok-remote-growth-manager-marketing-sales-silverback-strategies-1138445",
+      "company": "Silverback Strategies",
+      "position": "Growth Manager, Marketing & Sales",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Silverback Strategies is a performance marketing agency built to help marketers grow and capitalize on change. Ad Age, Inc Magazine, The Washington Post, The Washingtonian, and The Washington Business Journal have recognized Silverback as one of the best places to work. We hire the best and help...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445",
+      "postedAt": "2026-12-02T10:20:29+00:00",
+      "tags": [
+        "Go"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-version2-ai-business-development-representative-givzey-1138443",
+      "company": "Givzey",
+      "position": "Version2.ai Business Development Representative",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "About Givzey and Version2.ai Join one of the fastest-growing companies in AI. Givzey is a B2B SaaS technology company serving the nonprofit sector, with a mission to unlock more generosity through AI-powered donor engagement. At the center of that work is Version2.ai, home of the Virtual Engagement...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443",
+      "postedAt": "2026-12-02T07:49:35+00:00",
+      "tags": [],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
+      "company": "Ontrac Solutions",
+      "position": "Senior Full Stack Software Engineer â Java & GCP",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "ABOUT ONTRAC SOLUTIONS Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
+      "postedAt": "2026-12-02T05:00:59+00:00",
       "tags": [
         "TypeScript",
-        "Rust",
-        "Node.js",
-        "Claude Code"
+        "PostgreSQL",
+        "GCP",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-middle-senior-smm-manager-scriptwriter-genesis-1138441",
+      "company": "Genesis",
+      "position": "Middle/Senior SMM Manager (Scriptwriter)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "We're looking for an SMM Manager who writes scripts that go viral and turns those views into clicks and revenue. You've grown accounts from zero, and you can show the videos to prove it. This isn't a role where you just post content and report on reach. You'll own expert accounts end-to-end, write...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-middle-senior-smm-manager-scriptwriter-genesis-1138441",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-middle-senior-smm-manager-scriptwriter-genesis-1138441",
+      "postedAt": "2026-12-02T04:41:05+00:00",
+      "tags": [
+        "Go"
       ],
       "companyIcon": ""
     },
@@ -126,145 +215,6 @@
       "companyIcon": ""
     },
     {
-      "id": "rok-remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
-      "company": "Truelogic Software",
-      "position": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
-      "postedAt": "2026-11-28T01:40:41+00:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Node.js",
-        "PostgreSQL",
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-data-scientist-enterprise-analytics-gitlab-1138232",
-      "company": "GitLab",
-      "position": "Data Scientist, Enterprise Analytics",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
-      "postedAt": "2026-11-27T23:40:34+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-founding-engineer-3y-health-1138213",
-      "company": "3Y Health",
-      "position": "Founding Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-founding-engineer-3y-health-1138213",
-      "postedAt": "2026-11-27T03:20:38+00:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "PostgreSQL",
-        "AWS",
-        "Claude Code",
-        "Cursor",
-        "React Native",
-        "Kotlin"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-software-engineer-3y-health-1138212",
-      "company": "3Y Health",
-      "position": "Senior Software Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212",
-      "postedAt": "2026-11-27T03:00:43+00:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "PostgreSQL",
-        "AWS",
-        "Claude Code",
-        "Cursor",
-        "React Native",
-        "Kotlin"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-account-executive-us-west-coder-technologies-inc-1138207",
-      "company": "Coder Technologies Inc.",
-      "position": "Senior Account Executive (US West)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Coder is looking for a Senior Account Executive to grow our diverse customer base. You’ll help bring Coder’s platform to some of the largest companies in the world, who are focused on executing AI-centric software development at scale. This role is about building trusted relationships, shaping...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207",
-      "postedAt": "2026-11-27T01:20:36+00:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-software-developer-loopio-inc-1138202",
-      "company": "Loopio Inc.",
-      "position": "Senior Software Developer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Take your career to new heights with Loopio! ðâ¨ Loopio is a workplace that unleashes learning & growth opportunities for our Loopers. We provide autonomous, challenging work that allows each employee to master their craft. We attract and retain people who are naturally curious, have grit and...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-      "postedAt": "2026-11-27T00:00:03+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Rust",
-        "AWS",
-        "Docker",
-        "Java",
-        "Flask",
-        "MySQL"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5486780008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Beneficial Deployment",
@@ -292,7 +242,7 @@
       "location": "Bangalore, India",
       "remote": false,
       "salary": "",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working...",
+      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments in India. You'll be the technical lead for nonprofits, research organizations and public institutions across education, health and economic mobility. You'll run discovery with partners, build alongside their teams, support a...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
@@ -394,6 +344,24 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
+      "id": "wwr-crazy-maple-studio-ai-assisted-story-writer-1099-contract",
+      "company": "Crazy Maple Studio",
+      "position": "AI-Assisted Story Writer (1099 Contract)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Culver City, California, United States URL: https://jobs.workable.com/company/kZSiaRVHB45MDzQ7znFJSV/jobs-at-crazy-maple-studio Crazy Maple Studio is a fast-growing company based in the Bay Area and Los Angeles, focusing on mobile gaming, reading, and streaming. We are proud to have a...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract",
+      "postedAt": "2026-11-13T15:58:18+00:00",
+      "tags": [
+        "Rust",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "wwr-sezzle-data-engineer-ii-credit-reporting",
       "company": "Sezzle",
       "position": "Data Engineer II, Credit Reporting",
@@ -492,26 +460,6 @@
         "AWS",
         "Copilot",
         "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-      "company": "Secure Privacy",
-      "position": "Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Europe (DK) URL: https://secureprivacy.ai Secure Privacy is expanding, and we’re looking for an experienced Senior Full-Stack Developer with expertise in .NET, C#, and MongoDB, along with GDPR experience, to join our team! You’ll work remotely with a diverse group of developers,...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-      "postedAt": "2026-11-05T12:39:27+00:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "Angular",
-        "MongoDB"
       ],
       "companyIcon": ""
     },
@@ -1898,8 +1846,8 @@
       "id": "anth-5391062008",
       "company": "Anthropic",
       "position": "AI Outcomes Manager, Financial Services",
-      "location": "Austin, TX | Remote-Friendly, United States; Chicago, IL; San Francisco, CA | Se",
-      "remote": true,
+      "location": "Austin, TX; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | W",
+      "remote": false,
       "salary": "",
       "description": "Join Anthropic's Customer Success team as an AI Outcome Manager in a high-impact role driving AI adoption across our Financial Services segment. As an AI Outcome Manager for FSI, you'll be the strategic partner and a trusted advisor to our most complex customers with a portfolio spanning Banking,...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391062008",
