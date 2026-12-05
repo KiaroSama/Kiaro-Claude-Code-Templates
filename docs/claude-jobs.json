@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T03:51:26.501388+00:00",
+  "lastUpdated": "2026-12-05T11:27:14.348966+00:00",
   "totalJobs": 113,
   "sources": [
     "Anthropic",
@@ -9,23 +9,139 @@
   ],
   "jobs": [
     {
-      "id": "hn-50745427",
-      "company": "WorldReplica",
-      "position": "Senior Platform Engineer",
-      "location": "Zurich, Switzerland",
+      "id": "anth-5502425008",
+      "company": "Anthropic",
+      "position": "Product Marketing Manager, Integrations and Partners for Claude Apps",
+      "location": "San Francisco, CA | New York City, NY",
       "remote": false,
       "salary": "",
-      "description": "We're an AI-first company in Zurich building an always-on AI strategy companion for boards and executives. It keeps a digital twin of their company connected to what's happening in geopolitics, regulation and markets, with AI agents working in the background, so they can make better strategic...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50745427",
+      "description": "We're looking for a senior Product Marketing Manager to lead product marketing for Claude integrations and partners. Connectors, plugins and app integrations help people use Claude with the tools they already know and love. You'll lead integration launches and work with partners to show people what...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
+      "postedAt": "2026-12-05T00:05:34-05:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "hn-50766939",
+      "company": "Braid Technologies",
+      "position": "DevOps Engineer",
+      "location": "REMOTE (US only)",
+      "remote": true,
+      "salary": "$110k–$135k",
+      "description": "Braid makes banks \"developer friendly.\" Partner banks and fintechs use our platform to move money over ACH, wire, FedNow and card networks, so uptime, security and auditability matter every day. We're hiring a DevOps Engineer to own our AWS infrastructure as code (CloudFormation). You'd also own...",
+      "applyUrl": "https://news.ycombinator.com/item?id=50766939",
       "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50745427",
-      "postedAt": "2026-12-03T13:36:15+00:00",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50766939",
+      "postedAt": "2026-12-04T21:12:45+00:00",
       "tags": [
         "Python",
         "AWS",
-        "Claude Code",
-        "Cursor"
+        "Claude Code"
       ],
+      "companyIcon": ""
+    },
+    {
+      "id": "anth-5501749008",
+      "company": "Anthropic",
+      "position": "Security Software Engineer, Claude Code",
+      "location": "San Francisco, CA | New York City, NY",
+      "remote": false,
+      "salary": "",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "postedAt": "2026-12-04T13:13:31-05:00",
+      "tags": [
+        "TypeScript",
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "rok-remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+      "company": "EverAI",
+      "position": "Junior Performance Marketer (Remote - Ukraine)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Our Vision & Products ð EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+      "postedAt": "2026-12-04T09:20:05+00:00",
+      "tags": [
+        "AWS",
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-staff-engineer-mobile-healthie-1138549",
+      "company": "Healthie",
+      "position": "Staff Engineer, Mobile",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Our Mission Healthie is an AI-Native, ONC Certified EHR for modern outpatient healthcare. Healthie is proud to power clinically excellent healthcare for over 40,000 providers who deliver clinically excellent healthcare - longitudinal and collaboratively, with patient and provider experiences at the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "postedAt": "2026-12-04T05:40:10+00:00",
+      "tags": [
+        "React",
+        "Rust",
+        "Claude Code",
+        "Cursor",
+        "React Native",
+        "Swift",
+        "Kotlin",
+        "Ruby",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-ai-marketer-sermo-1138497",
+      "company": "Sermo",
+      "position": "AI Marketer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "We are looking for a builder who reaches for AI first. Your job is to find where marketing loses time and money to manual, repetitive work and replace it with AI workflows, agents and automations. This is hands-on: you spot the opportunity, build the fix and measure the impact. You'll report to a...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+      "postedAt": "2026-12-03T06:18:51+00:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-sales-development-representative-middle-east-market-abnormal-1138491",
+      "company": "Abnormal",
+      "position": "Sales Development Representative, Middle East Market",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "About the Role We are hiring the “best of the best” sales professionals who are passionate about their craft and want to continue to excel within our elite sales organization. Our Business Development Representatives will be the “tip of the spear” in the sales process within an assigned territory...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
+      "postedAt": "2026-12-03T04:20:20+00:00",
+      "tags": [],
       "companyIcon": ""
     },
     {
@@ -114,103 +230,6 @@
       "postedAt": "2026-12-02T04:41:05+00:00",
       "tags": [
         "Go"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-engagement-manager-medicaid-analytics-arcadia-1138420",
-      "company": "Arcadia",
-      "position": "Engagement Manager, Medicaid Analytics",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Arcadia is the most trusted healthcare platform powering outcomes. We transform complex healthcare data into trusted intelligence, helping providers, payers, and life sciences organizations act with clarity, make confident decisions, and achieve measurable clinical, operational, and financial...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
-      "postedAt": "2026-12-01T21:40:29+00:00",
-      "tags": [
-        "Rust"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
-      "company": "HighLevel",
-      "position": "Staff Data Scientist - Core Revenue Retention",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About HighLevel: HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date,...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
-      "postedAt": "2026-12-01T08:20:40+00:00",
-      "tags": [
-        "Python",
-        "Rust"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
-      "company": "Luxury Presence",
-      "position": "Staff Product Engineer, Client Marketing - US (Remote)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ Real Trends top 100...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
-      "postedAt": "2026-12-01T01:40:34+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Rust",
-        "Node.js",
-        "PostgreSQL",
-        "AWS",
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-software-engineer-in-test-veeva-systems-1138373",
-      "company": "Veeva Systems",
-      "position": "Software Engineer in Test",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
-      "postedAt": "2026-11-30T22:40:40+00:00",
-      "tags": [
-        "JavaScript",
-        "Python",
-        "Rust",
-        "AWS",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-principal-ai-architect-oleole-travoom-1138353",
-      "company": "Travoom",
-      "position": "Principal AI Architect â OleOle",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Company Description Company Description OleOle is building a global social network and messaging platform for football fans. Our mission is to create a single global community where supporters can follow their club and country, connect with other fans, message and call each other, follow live...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353",
-      "postedAt": "2026-11-30T01:40:44+00:00",
-      "tags": [
-        "Python"
       ],
       "companyIcon": ""
     },
@@ -344,16 +363,16 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "wwr-crazy-maple-studio-ai-assisted-story-writer-1099-contract",
+      "id": "wwr-crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "Crazy Maple Studio",
       "position": "AI-Assisted Story Writer (1099 Contract)",
       "location": "Remote",
       "remote": true,
       "salary": "",
       "description": "Headquarters: Culver City, California, United States URL: https://jobs.workable.com/company/kZSiaRVHB45MDzQ7znFJSV/jobs-at-crazy-maple-studio Crazy Maple Studio is a fast-growing company based in the Bay Area and Los Angeles, focusing on mobile gaming, reading, and streaming. We are proud to have a...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "postedAt": "2026-11-13T15:58:18+00:00",
       "tags": [
         "Rust",
@@ -362,16 +381,16 @@
       "companyIcon": ""
     },
     {
-      "id": "wwr-sezzle-data-engineer-ii-credit-reporting",
+      "id": "wwr-sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "Sezzle",
       "position": "Data Engineer II, Credit Reporting",
       "location": "Remote",
       "remote": true,
       "salary": "$2,800 - $4,500",
       "description": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $2,800 - $4,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "postedAt": "2026-11-11T17:01:13+00:00",
       "tags": [
         "Python",
@@ -382,16 +401,16 @@
       "companyIcon": ""
     },
     {
-      "id": "wwr-sezzle-senior-data-engineer-credit-reporting",
+      "id": "wwr-sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "Sezzle",
       "position": "Senior Data Engineer, Credit Reporting",
       "location": "Remote",
       "remote": true,
       "salary": "$4,500 - $6,000",
       "description": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $4,500 - $6,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "postedAt": "2026-11-11T17:01:11+00:00",
       "tags": [
         "Python",
@@ -444,16 +463,16 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "wwr-drfirst-com-inc-senior-software-engineer",
+      "id": "wwr-drfirst-com-inc-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "DRFIRST COM INC",
       "position": "Senior Software Engineer",
       "location": "Remote",
       "remote": true,
       "salary": "",
       "description": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fc2a6c7e-ef54-4ed9-8c04-d5aca23f99e3 Senior Software Engineer, eRx Enterprise and Gadget About DrFirst For 25 years, DrFirst has empowered providers and patients to achieve better...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "postedAt": "2026-11-05T13:22:33+00:00",
       "tags": [
         "JavaScript",
@@ -1008,28 +1027,6 @@
       "tags": [
         "Rust",
         "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5434369008",
-      "company": "Anthropic",
-      "position": "Product Manager, Enterprise Privacy",
-      "location": "San Francisco, CA | New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "As a Product Manager focused on Enterprise Privacy, you'll collaborate with Privacy Engineering, Infrastructure, Trust and Safety, Legal, Security, GTM, enterprise and platform product teams, and our cloud partners to evolve and extend the controls that enterprises, regulated industries, and...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008",
-      "postedAt": "2026-10-07T13:23:27-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "GCP",
-        "Azure",
         "Claude Code",
         "Anthropic"
       ],
