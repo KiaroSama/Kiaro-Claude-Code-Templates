@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T11:27:14.348966+00:00",
-  "totalJobs": 113,
+  "lastUpdated": "2026-12-06T11:18:42.158629+00:00",
+  "totalJobs": 111,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,45 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-security-lead-remote-europe-everai-1138606",
+      "company": "EverAI",
+      "position": "Security Lead (Remote - Europe)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Our Vision & Products ð EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+      "postedAt": "2026-12-05T08:00:04+00:00",
+      "tags": [
+        "Python",
+        "AWS",
+        "GCP",
+        "Kubernetes",
+        "Claude Code",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-grc-customer-trust-engineer-lattice-1138595",
+      "company": "Lattice",
+      "position": "Senior GRC & Customer Trust Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Location Requirement: This role is open to candidates located in British Columbia or Ontario, Canada. At this time, we are only able to hire employees residing in these provinces. This is Security at Lattice As part of Lattice’s Security team, you’ll help evolve our Governance, Risk, Compliance...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
+      "postedAt": "2026-12-05T04:20:05+00:00",
+      "tags": [
+        "Rust"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "anth-5502425008",
       "company": "Anthropic",
@@ -29,22 +68,18 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "hn-50766939",
-      "company": "Braid Technologies",
-      "position": "DevOps Engineer",
-      "location": "REMOTE (US only)",
+      "id": "rok-remote-membership-content-producer-healthy-gamer-1138580",
+      "company": "Healthy Gamer",
+      "position": "Membership Content Producer",
+      "location": "Remote",
       "remote": true,
-      "salary": "$110k–$135k",
-      "description": "Braid makes banks \"developer friendly.\" Partner banks and fintechs use our platform to move money over ACH, wire, FedNow and card networks, so uptime, security and auditability matter every day. We're hiring a DevOps Engineer to own our AWS infrastructure as code (CloudFormation). You'd also own...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50766939",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50766939",
-      "postedAt": "2026-12-04T21:12:45+00:00",
-      "tags": [
-        "Python",
-        "AWS",
-        "Claude Code"
-      ],
+      "salary": "",
+      "description": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+      "postedAt": "2026-12-04T15:40:08+00:00",
+      "tags": [],
       "companyIcon": ""
     },
     {
@@ -68,6 +103,24 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "rok-remote-product-designer-remote-termgrid-1138569",
+      "company": "TermGrid",
+      "position": "Product Designer - Remote",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Termgrid is rewriting the rules of private capital markets. We built the category-defining operating system for deal professionals — the platform where the world's most sophisticated private equity sponsors , lenders , and advisors manage every stage of their financing workflows. Founded in 2019 by...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+      "postedAt": "2026-12-04T12:00:24+00:00",
+      "tags": [
+        "Rust",
+        "Cursor"
+      ],
+      "companyIcon": ""
     },
     {
       "id": "rok-remote-junior-performance-marketer-remote-ukraine-everai-1138561",
@@ -130,21 +183,6 @@
       "companyIcon": ""
     },
     {
-      "id": "rok-remote-sales-development-representative-middle-east-market-abnormal-1138491",
-      "company": "Abnormal",
-      "position": "Sales Development Representative, Middle East Market",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About the Role We are hiring the “best of the best” sales professionals who are passionate about their craft and want to continue to excel within our elite sales organization. Our Business Development Representatives will be the “tip of the spear” in the sales process within an assigned territory...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
-      "postedAt": "2026-12-03T04:20:20+00:00",
-      "tags": [],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5498624008",
       "company": "Anthropic",
       "position": "AI Outcomes Manager, Life Sciences",
@@ -163,75 +201,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "rok-remote-growth-manager-marketing-sales-silverback-strategies-1138445",
-      "company": "Silverback Strategies",
-      "position": "Growth Manager, Marketing & Sales",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Silverback Strategies is a performance marketing agency built to help marketers grow and capitalize on change. Ad Age, Inc Magazine, The Washington Post, The Washingtonian, and The Washington Business Journal have recognized Silverback as one of the best places to work. We hire the best and help...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445",
-      "postedAt": "2026-12-02T10:20:29+00:00",
-      "tags": [
-        "Go"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-version2-ai-business-development-representative-givzey-1138443",
-      "company": "Givzey",
-      "position": "Version2.ai Business Development Representative",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About Givzey and Version2.ai Join one of the fastest-growing companies in AI. Givzey is a B2B SaaS technology company serving the nonprofit sector, with a mission to unlock more generosity through AI-powered donor engagement. At the center of that work is Version2.ai, home of the Virtual Engagement...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443",
-      "postedAt": "2026-12-02T07:49:35+00:00",
-      "tags": [],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-      "company": "Ontrac Solutions",
-      "position": "Senior Full Stack Software Engineer â Java & GCP",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "ABOUT ONTRAC SOLUTIONS Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-      "postedAt": "2026-12-02T05:00:59+00:00",
-      "tags": [
-        "TypeScript",
-        "PostgreSQL",
-        "GCP",
-        "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-middle-senior-smm-manager-scriptwriter-genesis-1138441",
-      "company": "Genesis",
-      "position": "Middle/Senior SMM Manager (Scriptwriter)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "We're looking for an SMM Manager who writes scripts that go viral and turns those views into clicks and revenue. You've grown accounts from zero, and you can show the videos to prove it. This isn't a role where you just post content and report on reach. You'll own expert accounts end-to-end, write...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-middle-senior-smm-manager-scriptwriter-genesis-1138441",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-middle-senior-smm-manager-scriptwriter-genesis-1138441",
-      "postedAt": "2026-12-02T04:41:05+00:00",
-      "tags": [
-        "Go"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5486780008",
@@ -339,6 +308,30 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "wwr-life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Life360",
+      "position": "Senior Software Engineer, Verticals (AI Native)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Canada URL: http://www.life360.com About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-14T17:00:42+00:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Cursor",
+        "Copilot",
+        "Swift",
+        "Kotlin"
+      ],
+      "companyIcon": ""
     },
     {
       "id": "anth-5469291008",
@@ -461,26 +454,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "wwr-drfirst-com-inc-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "DRFIRST COM INC",
-      "position": "Senior Software Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fc2a6c7e-ef54-4ed9-8c04-d5aca23f99e3 Senior Software Engineer, eRx Enterprise and Gadget About DrFirst For 25 years, DrFirst has empowered providers and patients to achieve better...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-05T13:22:33+00:00",
-      "tags": [
-        "JavaScript",
-        "AWS",
-        "Copilot",
-        "Java"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "hn-50373706",
