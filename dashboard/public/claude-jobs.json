@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T12:34:47.506921+00:00",
-  "totalJobs": 117,
+  "lastUpdated": "2026-12-08T16:24:07.372721+00:00",
+  "totalJobs": 119,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,86 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "hn-50807781",
+      "company": "Serendy",
+      "position": "Senior Mobile Engineer",
+      "location": "Part-time freelance from Jan 2027, more permanent from July 2027 with stock opti",
+      "remote": true,
+      "salary": "",
+      "description": "New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in...",
+      "applyUrl": "https://news.ycombinator.com/item?id=50807781",
+      "source": "HackerNews",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50807781",
+      "postedAt": "2026-12-08T13:12:30+00:00",
+      "tags": [
+        "React",
+        "PostgreSQL",
+        "Supabase",
+        "Claude Code",
+        "React Native"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-head-of-product-impruvon-1138706",
+      "company": "Impruvon",
+      "position": "Head of Product",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and long-term care. In these settings, a large share of medication administration is handled by...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+      "postedAt": "2026-12-07T08:00:07+00:00",
+      "tags": [
+        "Go",
+        "Claude Code",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-staff-integration-engineer-oura-1138685",
+      "company": "ÅURA",
+      "position": "Staff Integration Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "postedAt": "2026-12-07T01:00:12+00:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-integration-engineer-oura-1138684",
+      "company": "ÅURA",
+      "position": "Senior Integration Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "postedAt": "2026-12-07T00:40:04+00:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-billing-specialist-meltzer-hellrung-llc-1138667",
       "company": "Meltzer Hellrung LLC",
@@ -149,23 +229,6 @@
       "companyIcon": ""
     },
     {
-      "id": "rok-remote-senior-grc-customer-trust-engineer-lattice-1138595",
-      "company": "Lattice",
-      "position": "Senior GRC & Customer Trust Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Location Requirement: This role is open to candidates located in British Columbia or Ontario, Canada. At this time, we are only able to hire employees residing in these provinces. This is Security at Lattice As part of Lattice’s Security team, you’ll help evolve our Governance, Risk, Compliance...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
-      "postedAt": "2026-12-05T04:20:05+00:00",
-      "tags": [
-        "Rust"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5502425008",
       "company": "Anthropic",
       "position": "Product Marketing Manager, Integrations and Partners for Claude Apps",
@@ -255,31 +318,6 @@
       "tags": [
         "AWS",
         "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-engineer-mobile-healthie-1138549",
-      "company": "Healthie",
-      "position": "Staff Engineer, Mobile",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Our Mission Healthie is an AI-Native, ONC Certified EHR for modern outpatient healthcare. Healthie is proud to power clinically excellent healthcare for over 40,000 providers who deliver clinically excellent healthcare - longitudinal and collaboratively, with patient and provider experiences at the...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
-      "postedAt": "2026-12-04T05:40:10+00:00",
-      "tags": [
-        "React",
-        "Rust",
-        "Claude Code",
-        "Cursor",
-        "React Native",
-        "Swift",
-        "Kotlin",
-        "Ruby",
-        "Rails"
       ],
       "companyIcon": ""
     },
@@ -664,8 +702,8 @@
       "id": "anth-5455618008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Public Sector (State & Local Government)",
-      "location": "New York City, NY; San Francisco, CA; Washington, DC",
-      "remote": false,
+      "location": "Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States;",
+      "remote": true,
       "salary": "",
       "description": "As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping state and local government agencies understand the value of Claude and paint the vision on how they can successfully integrate and deploy Claude into their technology...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5455618008",
@@ -895,7 +933,7 @@
       "id": "anth-5455627008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Public Sector (Federal Civilan)",
-      "location": "Washington, DC",
+      "location": "New York City, NY; San Francisco, CA; Washington, DC",
       "remote": false,
       "salary": "",
       "description": "As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping federal civilian government agencies understand the value of Claude and paint the vision on how they can successfully integrate and deploy Claude into their...",
@@ -916,8 +954,8 @@
       "id": "anth-5460211008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Public Sector (GovTech)",
-      "location": "Washington, DC",
-      "remote": false,
+      "location": "Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA",
+      "remote": true,
       "salary": "",
       "description": "As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping systems integrators, startups, and other GovTech companies understand the value of Claude and paint the vision on how they can successfully integrate and deploy...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008",
