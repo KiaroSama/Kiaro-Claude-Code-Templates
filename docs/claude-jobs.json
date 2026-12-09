@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T16:24:07.372721+00:00",
-  "totalJobs": 119,
+  "lastUpdated": "2026-12-09T15:52:54.713742+00:00",
+  "totalJobs": 123,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,94 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "hn-50818380",
+      "company": "TalentGro Global",
+      "position": "Senior Full Stack Developer",
+      "location": "Zirakpur, India",
+      "remote": false,
+      "salary": "",
+      "description": "HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are, what you have built, your GitHub link and portfolio. TalentGro Global is an edtech company. We help schools, colleges and universities map each...",
+      "applyUrl": "https://news.ycombinator.com/item?id=50818380",
+      "source": "HackerNews",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50818380",
+      "postedAt": "2026-12-09T04:24:25+00:00",
+      "tags": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "Docker",
+        "Claude Code",
+        "Redis"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "anth-5505465008",
+      "company": "Anthropic",
+      "position": "Staff+ Software Engineer, Multi-Agent Systems",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "remote": false,
+      "salary": "",
+      "description": "Anthropic's Infrastructure organization builds and operates the systems that train, serve, and secure our AI models. We are building a multi-agent swarm: an agent harness in which teams of Claude agents plan work, coordinate with each other, and carry out real infrastructure tasks from start to...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+      "postedAt": "2026-12-08T14:11:28-05:00",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "Rust",
+        "AWS",
+        "Kubernetes",
+        "Claude Code",
+        "Rails",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "rok-remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
+      "company": "Loadsmart",
+      "position": "Marketing Demand Generation Manager, Europe",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
+      "postedAt": "2026-12-08T13:40:10+00:00",
+      "tags": [
+        "Go",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "anth-5447795008",
+      "company": "Anthropic",
+      "position": "Data Center Mechanical Engineer",
+      "location": "Remote-Friendly (Travel Required), United States",
+      "remote": true,
+      "salary": "",
+      "description": "You'll like it here if: You want to own hard problems end to end, with no \"not my job\". You'd rather build and test something this week than debate it for a month. You're keen to use AI tools like Claude Code to move faster. You don't need experience with them; we'll get you up to speed quickly....",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008",
+      "postedAt": "2026-12-08T13:38:13-05:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
     {
       "id": "hn-50807781",
       "company": "Serendy",
@@ -26,6 +114,91 @@
         "Supabase",
         "Claude Code",
         "React Native"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "company": "Experian",
+      "position": "Product Manager, Healthcare Platforms & Integrations",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "postedAt": "2026-12-08T12:20:07+00:00",
+      "tags": [
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-staff-software-engineer-l4-twilio-1138740",
+      "company": "Twilio",
+      "position": "Staff, Software Engineer (L4)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work ,...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
+      "postedAt": "2026-12-08T02:20:12+00:00",
+      "tags": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "AWS",
+        "Claude Code",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-full-stack-java-engineer-miratech-1138728",
+      "company": "Miratech",
+      "position": "Full Stack Java Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+      "postedAt": "2026-12-07T19:20:08+00:00",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "Kubernetes",
+        "Copilot",
+        "Java",
+        "Angular"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-customer-success-manager-strategic-accounts-ecp-1138724",
+      "company": "ECP",
+      "position": "Customer Success Manager, Strategic Accounts",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+      "postedAt": "2026-12-07T18:00:12+00:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Copilot",
+        "Swift"
       ],
       "companyIcon": ""
     },
@@ -84,25 +257,6 @@
         "Rust",
         "AWS",
         "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-billing-specialist-meltzer-hellrung-llc-1138667",
-      "company": "Meltzer Hellrung LLC",
-      "position": "Billing Specialist",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About Meltzer Hellrung We strive to be the “new generation immigration solutions” provider with an innovative spirit to disrupt and constantly improve the immigration process for companies, employees and their families. Founded in 2014, Meltzer Hellrung leverages technology, a service-oriented...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
-      "postedAt": "2026-12-06T11:40:06+00:00",
-      "tags": [
-        "Rust",
-        "AWS",
         "Copilot"
       ],
       "companyIcon": ""
@@ -204,31 +358,6 @@
       "companyIcon": ""
     },
     {
-      "id": "rok-remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
-      "company": "Miratech",
-      "position": "Senior Back-End Java Engineer (CX domain)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
-      "postedAt": "2026-12-05T12:20:04+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "AWS",
-        "Kubernetes",
-        "Claude Code",
-        "Copilot",
-        "Java",
-        "Rails"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5502425008",
       "company": "Anthropic",
       "position": "Product Marketing Manager, Integrations and Partners for Claude Apps",
@@ -247,21 +376,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "rok-remote-membership-content-producer-healthy-gamer-1138580",
-      "company": "Healthy Gamer",
-      "position": "Membership Content Producer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
-      "postedAt": "2026-12-04T15:40:08+00:00",
-      "tags": [],
-      "companyIcon": ""
     },
     {
       "id": "anth-5501749008",
@@ -284,42 +398,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "rok-remote-product-designer-remote-termgrid-1138569",
-      "company": "TermGrid",
-      "position": "Product Designer - Remote",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Termgrid is rewriting the rules of private capital markets. We built the category-defining operating system for deal professionals — the platform where the world's most sophisticated private equity sponsors , lenders , and advisors manage every stage of their financing workflows. Founded in 2019 by...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
-      "postedAt": "2026-12-04T12:00:24+00:00",
-      "tags": [
-        "Rust",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-junior-performance-marketer-remote-ukraine-everai-1138561",
-      "company": "EverAI",
-      "position": "Junior Performance Marketer (Remote - Ukraine)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Our Vision & Products ð EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
-      "postedAt": "2026-12-04T09:20:05+00:00",
-      "tags": [
-        "AWS",
-        "Claude Code"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5498624008",
@@ -382,6 +460,29 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "wwr-g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "G-P",
+      "position": "Software Engineer II",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: India URL: https://www.g-p.com About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-18T11:31:09+00:00",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Python",
+        "Node.js",
+        "AWS",
+        "Copilot",
+        "Rails"
+      ],
+      "companyIcon": ""
     },
     {
       "id": "anth-5483945008",
@@ -930,6 +1031,27 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
+      "id": "anth-5468392008",
+      "company": "Anthropic",
+      "position": "Data Center Electrical Engineer",
+      "location": "Remote-Friendly, United States",
+      "remote": true,
+      "salary": "",
+      "description": "You'll like it here if: You want to own hard problems end to end, with no \"not my job\". You'd rather build and test something this week than debate it for a month. You're keen to use AI tools like Claude Code to move faster. You don't need experience with them; we'll get you up to speed quickly....",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5468392008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5468392008",
+      "postedAt": "2026-10-30T12:37:34-04:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
       "id": "anth-5455627008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Public Sector (Federal Civilan)",
@@ -1210,27 +1332,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5441896008",
-      "company": "Anthropic",
-      "position": "Discovery Technical Operations Specialist ",
-      "location": "San Francisco, CA | New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic's legal team operates at the frontier of some of the most consequential legal and regulatory questions of our time — from landmark copyright matters to first-of-their-kind AI regulatory frameworks emerging across dozens of jurisdictions simultaneously. As we scale, the volume and...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5441896008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5441896008",
-      "postedAt": "2026-10-05T22:10:40-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "GCP",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "hn-49964448",
       "company": "ALBERT",
       "position": "Software Engineer",
@@ -1435,26 +1536,6 @@
       "companyIcon": ""
     },
     {
-      "id": "anth-5428014008",
-      "company": "Anthropic",
-      "position": "Product Designer, Safeguards",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "remote": false,
-      "salary": "",
-      "description": "Design at Anthropic sits at the intersection of craft, research, and product intuition. We're a small team working on products that millions of people use daily—and on interactions that don't have established conventions yet. Our work shapes how people experience AI: whether Claude feels like a...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008",
-      "postedAt": "2026-09-25T10:47:31-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5382518008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Public Sector ",
@@ -1466,26 +1547,6 @@
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5382518008",
       "postedAt": "2026-09-23T13:17:43-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5428124008",
-      "company": "Anthropic",
-      "position": "Product Designer, Design Systems",
-      "location": "San Francisco, CA",
-      "remote": false,
-      "salary": "",
-      "description": "Design at Anthropic sits at the intersection of craft, research, and product intuition. Design systems is a growing team working on products that millions of people use daily, and on interactions that don't have established conventions yet. Our work shapes how people experience AI: whether Claude...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5428124008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5428124008",
-      "postedAt": "2026-09-22T13:17:59-04:00",
       "tags": [
         "Rust",
         "AWS",
@@ -1528,27 +1589,6 @@
       "postedAt": "2026-09-17T20:13:04-04:00",
       "tags": [
         "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5421566008",
-      "company": "Anthropic",
-      "position": "Technical Architect ",
-      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York C",
-      "remote": true,
-      "salary": "",
-      "description": "Claude Code is changing how engineering organizations build software, and most of them need someone to show them how. That's you. Technical Architects help customers get real work done with Claude Code, Claude Tag (Claude Code as an agent in Slack), and the enterprise admin controls that decide...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
-      "postedAt": "2026-09-11T19:40:53-04:00",
-      "tags": [
-        "Rust",
-        "Go",
         "AWS",
         "Claude Code",
         "Anthropic"
@@ -1867,6 +1907,27 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
+      "id": "anth-5399162008",
+      "company": "Anthropic",
+      "position": "Manufacturing Engineer",
+      "location": "Remote-Friendly, United States",
+      "remote": true,
+      "salary": "",
+      "description": "You'll like it here if: You want to own hard problems end to end, with no \"not my job\". You'd rather build and test something this week than debate it for a month. You're keen to use AI tools like Claude Code to move faster. You don't need experience with them; we'll get you up to speed quickly....",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5399162008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5399162008",
+      "postedAt": "2026-08-24T11:17:33-04:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
       "id": "anth-5398227008",
       "company": "Anthropic",
       "position": "Staff+ Software Engineer, Auth & Identity",
@@ -1924,6 +1985,27 @@
       "tags": [
         "Rust",
         "Go",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5390765008",
+      "company": "Anthropic",
+      "position": "Applied AI Architect, Industries",
+      "location": "London, UK",
+      "remote": false,
+      "salary": "",
+      "description": "As an Applied AI Architect at Anthropic, you will be a pre-sales architect and trusted technical advisor to large enterprises. You'll help them understand the value of Claude and shape a vision for integrating and deploying it across their technology stack. You'll combine technical depth with...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
+      "postedAt": "2026-08-19T10:26:21-04:00",
+      "tags": [
+        "Python",
+        "Rust",
         "AWS",
         "Claude Code",
         "Anthropic"
@@ -2263,6 +2345,26 @@
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5068570008",
       "postedAt": "2026-04-03T12:12:57-04:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5152817008",
+      "company": "Anthropic",
+      "position": "Product Designer",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "remote": false,
+      "salary": "",
+      "description": "Design at Anthropic sits at the intersection of craft, research, and product intuition. We're a small team working on products that millions of people use daily—and on interactions that don't have established conventions yet. Our work shapes how people experience AI: whether Claude feels like a...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5152817008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5152817008",
+      "postedAt": "2026-03-14T16:42:09-04:00",
       "tags": [
         "Rust",
         "AWS",
