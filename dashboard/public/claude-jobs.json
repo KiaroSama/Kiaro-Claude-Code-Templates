@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-10T17:38:14.777128+00:00",
-  "totalJobs": 122,
+  "lastUpdated": "2026-12-11T18:57:44.548578+00:00",
+  "totalJobs": 120,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,92 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "anth-5508496008",
+      "company": "Anthropic",
+      "position": "Data Center Mechanical Engineer",
+      "location": "Remote-Friendly (Travel Required), United States",
+      "remote": true,
+      "salary": "",
+      "description": "We're looking for engineers who have built large data centers, know why the standard playbook says what it does, and can tell which parts of it still apply. You'll like it here if: You've delivered large sites and come away with a list of things you'd do differently. When you hear \"we do it this...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+      "postedAt": "2026-12-11T12:27:27-05:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5508491008",
+      "company": "Anthropic",
+      "position": "Data Center Electrical Engineer",
+      "location": "Remote-Friendly (Travel Required), United States",
+      "remote": true,
+      "salary": "",
+      "description": "We're looking for engineers who have built large data centers, know why the standard playbook says what it does, and can tell which parts of it still apply. You'll like it here if: You've delivered large sites and come away with a list of things you'd do differently. When you hear \"we do it this...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5508491008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5508491008",
+      "postedAt": "2026-12-11T12:26:02-05:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5508560008",
+      "company": "Anthropic",
+      "position": "Staff+ Software Engineer, Multi-Agent Systems",
+      "location": "London, UK",
+      "remote": false,
+      "salary": "",
+      "description": "Anthropic's Infrastructure organization builds and operates the systems that train, serve, and secure our AI models. We are building a multi-agent swarm: an agent harness in which teams of Claude agents plan work, coordinate with each other, and carry out real infrastructure tasks from start to...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008",
+      "postedAt": "2026-12-11T04:21:49-05:00",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "Rust",
+        "AWS",
+        "Kubernetes",
+        "Claude Code",
+        "Rails",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "hn-50843259",
+      "company": "ALBERT",
+      "position": "Software Engineer",
+      "location": "REMOTE, ALMOST ANYWHERE",
+      "remote": true,
+      "salary": "$750k",
+      "description": "We hire like a barbell: exceptional builders at the top, exceptional builders at the start, nothing in the middle. NEW GRADS (0 to 2 years out): We care that you’ve already shipped something with an LLM in it that real people used, and you can show us the link. You haven’t learned to hedge or wait...",
+      "applyUrl": "https://news.ycombinator.com/item?id=50843259",
+      "source": "HackerNews",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50843259",
+      "postedAt": "2026-12-10T19:45:43+00:00",
+      "tags": [
+        "React",
+        "Python",
+        "PostgreSQL",
+        "React Native"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "hn-50838670",
       "company": "Alternative Funding Group (AFG)",
@@ -395,46 +481,6 @@
       "postedAt": "2026-12-07T05:01:41+00:00",
       "tags": [
         "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-integration-engineer-oura-1138685",
-      "company": "ÅURA",
-      "position": "Staff Integration Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
-      "postedAt": "2026-12-07T01:00:12+00:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-integration-engineer-oura-1138684",
-      "company": "ÅURA",
-      "position": "Senior Integration Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
-      "postedAt": "2026-12-07T00:40:04+00:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Cursor",
-        "Copilot"
       ],
       "companyIcon": ""
     },
@@ -857,46 +903,6 @@
       "companyIcon": ""
     },
     {
-      "id": "wwr-sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Sezzle",
-      "position": "Data Engineer II, Credit Reporting",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$2,800 - $4,500",
-      "description": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $2,800 - $4,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-11T17:01:13+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "PostgreSQL",
-        "AWS"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Sezzle",
-      "position": "Senior Data Engineer, Credit Reporting",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$4,500 - $6,000",
-      "description": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $4,500 - $6,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-11T17:01:11+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "PostgreSQL",
-        "AWS"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5473198008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Democratic Partnerships ",
@@ -908,27 +914,6 @@
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5473198008",
       "postedAt": "2026-11-06T12:43:55-05:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5473195008",
-      "company": "Anthropic",
-      "position": "Applied AI Architect, International Policy",
-      "location": "San Francisco, CA | New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "As a member of the International Policy Applied AI team at Anthropic, you will be a trusted technical advisor to governments, AI Safety Institutes (AISIs), and multilateral institutions. You'll use your technical skills and your experience with government partners to help them understand frontier...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5473195008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5473195008",
-      "postedAt": "2026-11-06T12:43:11-05:00",
       "tags": [
         "Python",
         "Rust",
@@ -1493,8 +1478,8 @@
       "id": "anth-5446776008",
       "company": "Anthropic",
       "position": "Product Designer, Growth",
-      "location": "San Francisco, CA",
-      "remote": false,
+      "location": "New York City, NY; Remote-Friendly (Travel Required), United States; San Francis",
+      "remote": true,
       "salary": "",
       "description": "Growth at Anthropic is about helping people discover what Claude can do and make it part of how they work, from someone's first session to an entire company rolling out Claude. We're a small design team working across all of Anthropic's products, on problems that often don't have established...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5446776008",
@@ -1829,26 +1814,6 @@
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5415529008",
       "postedAt": "2026-09-04T12:11:40-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5415537008",
-      "company": "Anthropic",
-      "position": "Lead Technical Instructor",
-      "location": "New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic’s engineers are building some of the most ambitious AI systems and applications in the world. We also help engineers, architects, and technical practitioners across Anthropic, our partners, and our customers learn to build with Claude. Until now, technical instruction has largely been a...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5415537008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5415537008",
-      "postedAt": "2026-09-04T12:11:13-04:00",
       "tags": [
         "Rust",
         "AWS",
