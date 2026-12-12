@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T18:57:44.548578+00:00",
-  "totalJobs": 120,
+  "lastUpdated": "2026-12-12T17:40:28.730007+00:00",
+  "totalJobs": 117,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -400,70 +400,6 @@
         "Claude Code",
         "Cursor",
         "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-full-stack-java-engineer-miratech-1138728",
-      "company": "Miratech",
-      "position": "Full Stack Java Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
-      "postedAt": "2026-12-07T19:20:08+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "PostgreSQL",
-        "AWS",
-        "Kubernetes",
-        "Copilot",
-        "Java",
-        "Angular"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-customer-success-manager-strategic-accounts-ecp-1138724",
-      "company": "ECP",
-      "position": "Customer Success Manager, Strategic Accounts",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
-      "postedAt": "2026-12-07T18:00:12+00:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Copilot",
-        "Swift"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-head-of-product-impruvon-1138706",
-      "company": "Impruvon",
-      "position": "Head of Product",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and long-term care. In these settings, a large share of medication administration is handled by...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-head-of-product-impruvon-1138706",
-      "postedAt": "2026-12-07T08:00:07+00:00",
-      "tags": [
-        "Go",
-        "Claude Code",
-        "Rails"
       ],
       "companyIcon": ""
     },
