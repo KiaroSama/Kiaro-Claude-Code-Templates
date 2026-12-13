@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T17:40:28.730007+00:00",
-  "totalJobs": 117,
+  "lastUpdated": "2026-12-13T16:57:59.229719+00:00",
+  "totalJobs": 115,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,39 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-sr-revenue-management-services-advisor-model-n-1138889",
+      "company": "Model N",
+      "position": "Sr. Revenue Management Services Advisor",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Build What Matters At Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
+      "postedAt": "2026-12-12T01:00:08+00:00",
+      "tags": [
+        "Rust",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-advertising-content-intern-benzinga-1138882",
+      "company": "Benzinga",
+      "position": "Advertising Content Intern",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Overview The Advertising Content Intern will support the day-to-day execution and optimization of Benzinga's advertising content portfolio, partner landing pages, editorial syndication and performance reporting. This role will work closely with the Managing Editor of Advertising Content to develop...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+      "postedAt": "2026-12-11T20:20:07+00:00",
+      "tags": [],
+      "companyIcon": ""
+    },
     {
       "id": "anth-5508496008",
       "company": "Anthropic",
@@ -304,24 +337,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "rok-remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
-      "company": "Loadsmart",
-      "position": "Marketing Demand Generation Manager, Europe",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
-      "postedAt": "2026-12-08T13:40:10+00:00",
-      "tags": [
-        "Go",
-        "AWS"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5447795008",
       "company": "Anthropic",
       "position": "Mechanical Engineer",
@@ -360,46 +375,6 @@
         "Supabase",
         "Claude Code",
         "React Native"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-product-manager-healthcare-platforms-integrations-experian-1138767",
-      "company": "Experian",
-      "position": "Product Manager, Healthcare Platforms & Integrations",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
-      "postedAt": "2026-12-08T12:20:07+00:00",
-      "tags": [
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-software-engineer-l4-twilio-1138740",
-      "company": "Twilio",
-      "position": "Staff, Software Engineer (L4)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work ,...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
-      "postedAt": "2026-12-08T02:20:12+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "AWS",
-        "Claude Code",
-        "Cursor",
-        "Copilot"
       ],
       "companyIcon": ""
     },
@@ -819,24 +794,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "wwr-crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Crazy Maple Studio",
-      "position": "AI-Assisted Story Writer (1099 Contract)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Culver City, California, United States URL: https://jobs.workable.com/company/kZSiaRVHB45MDzQ7znFJSV/jobs-at-crazy-maple-studio Crazy Maple Studio is a fast-growing company based in the Bay Area and Los Angeles, focusing on mobile gaming, reading, and streaming. We are proud to have a...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-13T15:58:18+00:00",
-      "tags": [
-        "Rust",
-        "AWS"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5473198008",
