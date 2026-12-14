@@ -52564,8 +52564,8 @@
       "language": "javascript-typescript",
       "description": "Angular-App with Javascript-Typescript",
       "files": [
-        ".claude/commands/services.md",
-        ".claude/commands/components.md"
+        ".claude/commands/components.md",
+        ".claude/commands/services.md"
       ],
       "installCommand": "npx claude-code-templates@latest --template=angular-app --yes",
       "downloads": 0
@@ -52578,11 +52578,11 @@
       "category": "languages",
       "description": "Common project template",
       "files": [
-        "CLAUDE.md",
         ".mcp.json",
-        ".claude/commands/project-setup.md",
+        "CLAUDE.md",
+        "README.md",
         ".claude/commands/git-workflow.md",
-        "README.md"
+        ".claude/commands/project-setup.md"
       ],
       "installCommand": "npx claude-code-templates@latest --template=common --yes",
       "downloads": 0
@@ -52597,9 +52597,9 @@
       "description": "Django-App with Python",
       "files": [
         "CLAUDE.md",
-        ".claude/commands/admin.md",
         ".claude/commands/django-model.md",
-        ".claude/commands/views.md"
+        ".claude/commands/views.md",
+        ".claude/commands/admin.md"
       ],
       "installCommand": "npx claude-code-templates@latest --template=django-app --yes",
       "downloads": 0
@@ -52614,11 +52614,11 @@
       "description": "Fastapi-App with Python",
       "files": [
         "CLAUDE.md",
-        ".claude/commands/api-endpoints.md",
-        ".claude/commands/database.md",
         ".claude/commands/deployment.md",
-        ".claude/commands/auth.md",
-        ".claude/commands/testing.md"
+        ".claude/commands/database.md",
+        ".claude/commands/testing.md",
+        ".claude/commands/api-endpoints.md",
+        ".claude/commands/auth.md"
       ],
       "installCommand": "npx claude-code-templates@latest --template=fastapi-app --yes",
       "downloads": 0
@@ -52633,12 +52633,12 @@
       "description": "Flask-App with Python",
       "files": [
         "CLAUDE.md",
-        ".claude/commands/database.md",
-        ".claude/commands/deployment.md",
         ".claude/commands/blueprint.md",
+        ".claude/commands/deployment.md",
+        ".claude/commands/database.md",
         ".claude/commands/testing.md",
-        ".claude/commands/app-factory.md",
-        ".claude/commands/flask-route.md"
+        ".claude/commands/flask-route.md",
+        ".claude/commands/app-factory.md"
       ],
       "installCommand": "npx claude-code-templates@latest --template=flask-app --yes",
       "downloads": 0
@@ -52665,17 +52665,17 @@
       "category": "languages",
       "description": "Javascript-Typescript project template",
       "files": [
-        "CLAUDE.md",
         ".mcp.json",
+        "CLAUDE.md",
+        "README.md",
         ".claude/settings.json",
-        ".claude/commands/api-endpoint.md",
-        ".claude/commands/refactor.md",
-        ".claude/commands/typescript-migrate.md",
-        ".claude/commands/debug.md",
         ".claude/commands/lint.md",
         ".claude/commands/npm-scripts.md",
-        ".claude/commands/test.md",
-        "README.md"
+        ".claude/commands/refactor.md",
+        ".claude/commands/typescript-migrate.md",
+        ".claude/commands/api-endpoint.md",
+        ".claude/commands/debug.md",
+        ".claude/commands/test.md"
       ],
       "installCommand": "npx claude-code-templates@latest --template=javascript-typescript --yes",
       "downloads": 0
@@ -52690,10 +52690,10 @@
       "description": "Node-Api with Javascript-Typescript",
       "files": [
         "CLAUDE.md",
-        ".claude/commands/api-endpoint.md",
         ".claude/commands/database.md",
-        ".claude/commands/route.md",
-        ".claude/commands/middleware.md"
+        ".claude/commands/api-endpoint.md",
+        ".claude/commands/middleware.md",
+        ".claude/commands/route.md"
       ],
       "installCommand": "npx claude-code-templates@latest --template=node-api --yes",
       "downloads": 0
@@ -52706,8 +52706,8 @@
       "category": "languages",
       "description": "Python project template",
       "files": [
-        "CLAUDE.md",
         ".mcp.json",
+        "CLAUDE.md",
         ".claude/settings.json",
         ".claude/commands/lint.md",
         ".claude/commands/test.md"
@@ -52755,8 +52755,8 @@
       "category": "languages",
       "description": "Ruby project template",
       "files": [
-        "CLAUDE.md",
         ".mcp.json",
+        "CLAUDE.md",
         ".claude/settings.json",
         ".claude/commands/model.md",
         ".claude/commands/test.md"
@@ -52787,8 +52787,8 @@
       "language": "javascript-typescript",
       "description": "Vue-App with Javascript-Typescript",
       "files": [
-        ".claude/commands/composables.md",
-        ".claude/commands/components.md"
+        ".claude/commands/components.md",
+        ".claude/commands/composables.md"
       ],
       "installCommand": "npx claude-code-templates@latest --template=vue-app --yes",
       "downloads": 0

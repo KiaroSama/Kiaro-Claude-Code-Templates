@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T16:57:59.229719+00:00",
-  "totalJobs": 115,
+  "lastUpdated": "2026-12-14T18:23:53.961810+00:00",
+  "totalJobs": 116,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -337,6 +337,24 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
+      "id": "rok-remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
+      "company": "Loadsmart",
+      "position": "Marketing Demand Generation Manager, Europe",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
+      "postedAt": "2026-12-08T13:40:10+00:00",
+      "tags": [
+        "Go",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "anth-5447795008",
       "company": "Anthropic",
       "position": "Mechanical Engineer",
@@ -375,6 +393,23 @@
         "Supabase",
         "Claude Code",
         "React Native"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "company": "Experian",
+      "position": "Product Manager, Healthcare Platforms & Integrations",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "postedAt": "2026-12-08T12:20:07+00:00",
+      "tags": [
+        "Cursor"
       ],
       "companyIcon": ""
     },
@@ -478,12 +513,12 @@
     },
     {
       "id": "hn-50740373",
-      "company": "Via Agentic",
+      "company": "*No longer accepting new applications*",
       "position": "AI Engineer",
-      "location": "Los Angeles, CA",
+      "location": "On-site",
       "remote": false,
       "salary": "$120k–$190k",
-      "description": "We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or...",
+      "description": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first...",
       "applyUrl": "https://news.ycombinator.com/item?id=50740373",
       "source": "HackerNews",
       "sourceUrl": "https://news.ycombinator.com/item?id=50740373",
@@ -748,30 +783,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "wwr-life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Life360",
-      "position": "Senior Software Engineer, Verticals (AI Native)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Canada URL: http://www.life360.com About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-14T17:00:42+00:00",
-      "tags": [
-        "Rust",
-        "Go",
-        "AWS",
-        "Claude Code",
-        "Cursor",
-        "Copilot",
-        "Swift",
-        "Kotlin"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5469291008",
