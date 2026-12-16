@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T22:33:41.296180+00:00",
-  "totalJobs": 112,
+  "lastUpdated": "2026-12-16T13:55:21.451170+00:00",
+  "totalJobs": 113,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,67 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "anth-5510279008",
+      "company": "Anthropic",
+      "position": "Legal Operations Engineer",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "salary": "",
+      "description": "Anthropic's Legal team is growing quickly, and we’re looking for a software engineer to build the internal tools that help keep us running. This Legal Operations Engineer will join the team that designs, builds, and runs those tools, from intake and routing for legal requests to contract workflows...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5510279008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5510279008",
+      "postedAt": "2026-12-15T18:16:24-05:00",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "Rust",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "rok-remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+      "company": "ElevenLabs",
+      "position": "Engineering - Internal AI Transformation",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+      "postedAt": "2026-12-15T03:00:20+00:00",
+      "tags": [
+        "Python",
+        "Go",
+        "GCP",
+        "Docker",
+        "Kubernetes",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-content-marketing-manager-salesloft-1138967",
+      "company": "Salesloft",
+      "position": "Content Marketing Manager",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
+      "postedAt": "2026-12-15T01:00:23+00:00",
+      "tags": [
+        "Go"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
       "company": "Evolve Digital GmbH",
@@ -189,24 +250,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "rok-remote-seo-content-manager-contract-healthy-gamer-1138818",
-      "company": "Healthy Gamer",
-      "position": "SEO Content Manager (Contract)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
-      "postedAt": "2026-12-09T17:20:17+00:00",
-      "tags": [
-        "Rust",
-        "Go"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "hn-50824515",
       "company": "Hi James,",
       "position": "Software Engineer",
@@ -273,25 +316,6 @@
         "Docker",
         "Claude Code",
         "Redis"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-customer-engineer-collibra-1138799",
-      "company": "Collibra",
-      "position": "Staff Customer Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Joining Collibra’s Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that promise. As a Staff...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-      "postedAt": "2026-12-09T03:40:24+00:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Copilot"
       ],
       "companyIcon": ""
     },
