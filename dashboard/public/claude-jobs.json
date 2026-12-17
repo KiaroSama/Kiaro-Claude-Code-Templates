@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T13:55:21.451170+00:00",
-  "totalJobs": 113,
+  "lastUpdated": "2026-12-17T09:12:06.017484+00:00",
+  "totalJobs": 111,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -29,28 +29,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "rok-remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-      "company": "ElevenLabs",
-      "position": "Engineering - Internal AI Transformation",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-      "postedAt": "2026-12-15T03:00:20+00:00",
-      "tags": [
-        "Python",
-        "Go",
-        "GCP",
-        "Docker",
-        "Kubernetes",
-        "Rails"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "rok-remote-content-marketing-manager-salesloft-1138967",
@@ -736,27 +714,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5477416008",
-      "company": "Anthropic",
-      "position": "Research Engineer, AI Monitoring",
-      "location": "London, UK",
-      "remote": false,
-      "salary": "",
-      "description": "Our team builds, tests, deploys, and monitors the classifiers that block internal agents from taking dangerous actions. These classifiers run across RL, evals, and internal deployments, and are designed to catch things like sandbox escape attempts or exfiltration of sensitive data. When a...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008",
-      "postedAt": "2026-11-16T16:28:41-05:00",
-      "tags": [
-        "Rust",
-        "Go",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5469291008",
       "company": "Anthropic",
       "position": "Engineering Manager, Billing Platform",
@@ -1220,27 +1177,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5454800008",
-      "company": "Anthropic",
-      "position": "AI Outcomes Manager, Enterprise Tech",
-      "location": "San Francisco, CA | New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "Join Anthropic's Customer Success team in a high-visibility & high-impact role driving AI adoption across a small number of enterprise accounts in our Enterprise Tech segment. As our dedicated Customer Success Manager for Enterprise Tech Customers you’ll be their partner and trusted advisor helping...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5454800008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5454800008",
-      "postedAt": "2026-10-16T21:12:59-04:00",
-      "tags": [
-        "Rust",
-        "Go",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5454673008",
       "company": "Anthropic",
       "position": "Applied AI Engineer, Startups (Physical AI)",
@@ -1652,6 +1588,27 @@
       "postedAt": "2026-09-17T20:13:04-04:00",
       "tags": [
         "Rust",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5421566008",
+      "company": "Anthropic",
+      "position": "Technical Architect ",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "remote": false,
+      "salary": "",
+      "description": "Claude Code is changing how engineering organizations build software, and most of them need someone to show them how. That's you. Technical Architects help customers get real work done with Claude Code, Claude Tag (Claude Code as an agent in Slack), and the enterprise admin controls that decide...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
+      "postedAt": "2026-09-11T19:40:53-04:00",
+      "tags": [
+        "Rust",
+        "Go",
         "AWS",
         "Claude Code",
         "Anthropic"
