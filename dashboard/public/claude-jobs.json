@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T09:12:06.017484+00:00",
-  "totalJobs": 111,
+  "lastUpdated": "2026-12-18T09:04:52.742111+00:00",
+  "totalJobs": 113,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,50 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "company": "NVIDIA",
+      "position": "Staff Software Engineer, Full Stack",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "postedAt": "2026-12-17T09:00:08+00:00",
+      "tags": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+      "company": "Saviynt",
+      "position": "Territory Account Executive - Indianapolis, Ohio Valley",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Built for the AI age,...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+      "postedAt": "2026-12-17T00:00:12+00:00",
+      "tags": [
+        "Rust",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "anth-5510279008",
       "company": "Anthropic",
@@ -584,6 +628,27 @@
       "companyIcon": ""
     },
     {
+      "id": "wwr-collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Collibra",
+      "position": "Senior Customer Support Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Remote, Australia Joining Collibra’s Support team Collibra seeks to expand our Support Engineering team with the addition of a Senior Technical Support Engineer to support the company's growth. Collibra’s Senior Technical Support Engineers provide support that increases Collibra’s...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-20T06:00:44+00:00",
+      "tags": [
+        "PostgreSQL",
+        "Kubernetes",
+        "Copilot",
+        "Java",
+        "MySQL"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "anth-5486780008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Beneficial Deployment",
@@ -670,27 +735,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "wwr-elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "company": "Elvoro",
-      "position": "AI Creative Engineer (Social Media)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Elvoro URL: https://elvoro.com/ Python AI Creative Engineer (Social Media) – Elvoro Ltd Engagement: Project-based contract with planned expansion to Full-time Location: Remote, Worldwide Compensation: To be agreed About & Mission Elvoro is a founder-led AI social media marketing and...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "postedAt": "2026-11-18T00:12:31+00:00",
-      "tags": [
-        "React",
-        "JavaScript",
-        "Python",
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5484035008",
