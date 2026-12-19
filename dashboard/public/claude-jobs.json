@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T09:04:52.742111+00:00",
-  "totalJobs": 113,
+  "lastUpdated": "2026-12-19T08:51:49.294365+00:00",
+  "totalJobs": 112,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,53 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-senior-manager-ai-enabled-operations-tilt-1139157",
+      "company": "Tilt",
+      "position": "Senior Manager, AI-Enabled Operations",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+      "postedAt": "2026-12-18T05:00:07+00:00",
+      "tags": [],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+      "company": "Bounteous",
+      "position": "Senior Manager of NBX Decisioning Strategy",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide,...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+      "postedAt": "2026-12-18T01:40:07+00:00",
+      "tags": [
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-it-procurement-specialist-xsolla-1139122",
+      "company": "Xsolla",
+      "position": "IT Procurement Specialist",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+      "postedAt": "2026-12-18T01:00:16+00:00",
+      "tags": [],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-staff-software-engineer-full-stack-nvidia-1139093",
       "company": "NVIDIA",
@@ -89,81 +136,6 @@
       "tags": [
         "Go"
       ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
-      "company": "Evolve Digital GmbH",
-      "position": "CRO Manager E Commerce Â",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Du hast schon Onlineshops zum Wachsen gebracht und willst fÃ¼r Marken arbeiten, bei denen deine Entscheidungen spÃ¼rbar Umsatz bewegen? Dann Ã¼bernimm bei EVOLVE die Conversion-Optimierung und Funnelentwicklung von E-Commerce-Brands, von der ersten Analyse bis zum messbaren Ergebnis, mit KI als...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
-      "postedAt": "2026-12-14T16:00:16+00:00",
-      "tags": [
-        "AWS"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-      "company": "GitLab",
-      "position": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-      "postedAt": "2026-12-14T00:00:09+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "Go",
-        "PostgreSQL",
-        "Claude Code",
-        "Ruby",
-        "Rails",
-        "Vue.js",
-        "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "company": "Model N",
-      "position": "Sr. Revenue Management Services Advisor",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Build What Matters At Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "postedAt": "2026-12-12T01:00:08+00:00",
-      "tags": [
-        "Rust",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-advertising-content-intern-benzinga-1138882",
-      "company": "Benzinga",
-      "position": "Advertising Content Intern",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Overview The Advertising Content Intern will support the day-to-day execution and optimization of Benzinga's advertising content portfolio, partner landing pages, editorial syndication and performance reporting. This role will work closely with the Managing Editor of Advertising Content to develop...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
-      "postedAt": "2026-12-11T20:20:07+00:00",
-      "tags": [],
       "companyIcon": ""
     },
     {
@@ -628,6 +600,31 @@
       "companyIcon": ""
     },
     {
+      "id": "wwr-postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Postscript",
+      "position": "Senior Fullstack Engineer, Customer Context",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Remote Postscript is the AI messaging platform trusted by 20,000+ Shopify brands — including Brooklinen, Ruggable, True Classic, and Dr. Squatch. With a mission to make SMS your number one revenue driving channel, we built the best-in-class SMS marketing platform and launched...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-20T06:01:27+00:00",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Python",
+        "Rust",
+        "AWS",
+        "Kubernetes",
+        "Claude Code",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "wwr-collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "Collibra",
       "position": "Senior Customer Support Engineer",
@@ -689,29 +686,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "wwr-g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "G-P",
-      "position": "Software Engineer II",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: India URL: https://www.g-p.com About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-18T11:31:09+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Python",
-        "Node.js",
-        "AWS",
-        "Copilot",
-        "Rails"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5483945008",
