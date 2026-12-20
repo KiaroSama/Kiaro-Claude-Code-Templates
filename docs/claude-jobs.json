@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T08:51:49.294365+00:00",
-  "totalJobs": 112,
+  "lastUpdated": "2026-12-20T08:57:48.139637+00:00",
+  "totalJobs": 114,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,69 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "anth-5515771008",
+      "company": "Anthropic",
+      "position": "Finance Systems Integration Engineer",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "salary": "",
+      "description": "We're looking for a Finance Systems Integration Engineer to design, build and run the integrations that connect our finance systems with our suppliers and partners. Your primary focus is iPaaS and supply chain B2B integrations: exchanging purchase orders, acknowledgements, advance ship notices and...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
+      "postedAt": "2026-12-19T16:47:23-05:00",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "Rust",
+        "AWS",
+        "Claude Code",
+        "Cursor",
+        "Copilot",
+        "Java",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "rok-remote-it-compliance-operations-lead-ethena-1139252",
+      "company": "Ethena",
+      "position": "IT & Compliance Operations Lead",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Who we are We’re Ethena, an AI platform that’s revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training, Hotline, and Analytics, our agents work together...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+      "postedAt": "2026-12-19T02:20:08+00:00",
+      "tags": [],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "company": "Motorola Solutions",
+      "position": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "postedAt": "2026-12-18T13:40:09+00:00",
+      "tags": [
+        "TypeScript",
+        "Rust",
+        "Azure",
+        "Claude Code",
+        "Cursor",
+        "Copilot",
+        "Angular"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-senior-manager-ai-enabled-operations-tilt-1139157",
       "company": "Tilt",
@@ -120,23 +183,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "rok-remote-content-marketing-manager-salesloft-1138967",
-      "company": "Salesloft",
-      "position": "Content Marketing Manager",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
-      "postedAt": "2026-12-15T01:00:23+00:00",
-      "tags": [
-        "Go"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5508496008",
@@ -600,48 +646,45 @@
       "companyIcon": ""
     },
     {
-      "id": "wwr-postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Postscript",
-      "position": "Senior Fullstack Engineer, Customer Context",
+      "id": "wwr-beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "BeyondTrust",
+      "position": "Principal Software Security Architect",
       "location": "Remote",
       "remote": true,
       "salary": "",
-      "description": "Headquarters: Remote Postscript is the AI messaging platform trusted by 20,000+ Shopify brands — including Brooklinen, Ruggable, True Classic, and Dr. Squatch. With a mission to make SMS your number one revenue driving channel, we built the best-in-class SMS marketing platform and launched...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cyber security SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-20T06:01:27+00:00",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-21T18:31:16+00:00",
       "tags": [
-        "React",
-        "TypeScript",
-        "Python",
         "Rust",
         "AWS",
+        "Azure",
         "Kubernetes",
-        "Claude Code",
-        "Cursor",
-        "Copilot"
+        "Rails"
       ],
       "companyIcon": ""
     },
     {
-      "id": "wwr-collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Collibra",
-      "position": "Senior Customer Support Engineer",
+      "id": "wwr-wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "company": "Wrike",
+      "position": "Senior Product Builder - Talent Pool",
       "location": "Remote",
       "remote": true,
       "salary": "",
-      "description": "Headquarters: Remote, Australia Joining Collibra’s Support team Collibra seeks to expand our Support Engineering team with the addition of a Senior Technical Support Engineer to support the company's growth. Collibra’s Senior Technical Support Engineers provide support that increases Collibra’s...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: European Union - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-20T06:00:44+00:00",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "postedAt": "2026-11-21T06:03:00+00:00",
       "tags": [
+        "React",
+        "TypeScript",
         "PostgreSQL",
-        "Kubernetes",
-        "Copilot",
+        "Cursor",
         "Java",
-        "MySQL"
+        "Redis"
       ],
       "companyIcon": ""
     },
