@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T08:57:48.139637+00:00",
-  "totalJobs": 114,
+  "lastUpdated": "2026-12-21T10:00:45.223882+00:00",
+  "totalJobs": 115,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -646,6 +646,46 @@
       "companyIcon": ""
     },
     {
+      "id": "wwr-oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Oddball",
+      "position": "Senior Integration Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "$125,000 – $155,000",
+      "description": "Headquarters: URL: https://www.oddball.io Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-22T17:00:40+00:00",
+      "tags": [
+        "AWS",
+        "Claude Code",
+        "Copilot",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "wwr-oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Oddball",
+      "position": "Integration Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "$100,000 – $130,000",
+      "description": "Headquarters: URL: https://www.oddball.io Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-22T17:00:36+00:00",
+      "tags": [
+        "AWS",
+        "Claude Code",
+        "Copilot",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "wwr-beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "BeyondTrust",
       "position": "Principal Software Security Architect",
@@ -663,28 +703,6 @@
         "Azure",
         "Kubernetes",
         "Rails"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "company": "Wrike",
-      "position": "Senior Product Builder - Talent Pool",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: European Union - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "postedAt": "2026-11-21T06:03:00+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "Cursor",
-        "Java",
-        "Redis"
       ],
       "companyIcon": ""
     },
