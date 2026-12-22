@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21T10:00:45.223882+00:00",
-  "totalJobs": 115,
+  "lastUpdated": "2026-12-22T09:47:39.194846+00:00",
+  "totalJobs": 121,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,128 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "anth-5468890008",
+      "company": "Anthropic",
+      "position": "Manager of Applied AI Architecture, FSI",
+      "location": "San Francisco, CA | New York City, NY",
+      "remote": false,
+      "salary": "",
+      "description": "As manager of the Financial Services Solutions Architect team within Applied AI at Anthropic, you will drive the adoption of frontier AI in partnership with the rest of the go to market organization. We work with customers that include companies across banking, insurance, asset management, and...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
+      "postedAt": "2026-12-21T15:04:26-05:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5515594008",
+      "company": "Anthropic",
+      "position": "Applied AI Architect, Public Sector (National Laboratories)",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "remote": false,
+      "salary": "",
+      "description": "Scientists and engineers at the US Department of Energy (DOE) and its national laboratories work on some of the hardest problems in the world, from fusion energy and advanced reactors to new materials and quantum computing. As an Applied AI Architect on our Public Sector team, you will help them...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+      "postedAt": "2026-12-21T13:31:28-05:00",
+      "tags": [
+        "React",
+        "Python",
+        "Rust",
+        "AWS",
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "rok-remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "company": "Thomson Reuters",
+      "position": "Sr. Automation QA Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to deliver...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "postedAt": "2026-12-21T04:40:09+00:00",
+      "tags": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-ux-designer-marketing-gitlab-1139348",
+      "company": "GitLab",
+      "position": "Senior UX Designer, Marketing",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
+      "postedAt": "2026-12-21T01:40:08+00:00",
+      "tags": [
+        "Rust"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+      "company": "Guidewire",
+      "position": "Staff Engineer / Tech Lead- HazardHub",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industry’s most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. You’ll bring deep expertise in designing, architecting, building, and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+      "postedAt": "2026-12-20T14:00:08+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "PostgreSQL",
+        "AWS",
+        "Kubernetes",
+        "Ruby",
+        "GraphQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-manager-product-design-ai-buildertrend-1139332",
+      "company": "Buildertrend",
+      "position": "Senior Manager, Product Design - AI",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Compensation: $180,000-$210,000 per year Location: United States – Remote or Omaha, NE - Hybrid The job: As Senior Manager, Product Design, AI at Buildertrend, you'll lead design for how builders work with AI agents. Agents will take on more of the work of running a construction business (drafting,...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
+      "postedAt": "2026-12-20T12:40:09+00:00",
+      "tags": [
+        "Rust",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "anth-5515771008",
       "company": "Anthropic",
@@ -116,50 +238,6 @@
       "sourceUrl": "https://remoteok.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
       "postedAt": "2026-12-18T01:00:16+00:00",
       "tags": [],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-software-engineer-full-stack-nvidia-1139093",
-      "company": "NVIDIA",
-      "position": "Staff Software Engineer, Full Stack",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-      "postedAt": "2026-12-17T09:00:08+00:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker",
-        "Kubernetes",
-        "Rails"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
-      "company": "Saviynt",
-      "position": "Territory Account Executive - Indianapolis, Ohio Valley",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Built for the AI age,...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
-      "postedAt": "2026-12-17T00:00:12+00:00",
-      "tags": [
-        "Rust",
-        "AWS"
-      ],
       "companyIcon": ""
     },
     {
@@ -646,6 +724,61 @@
       "companyIcon": ""
     },
     {
+      "id": "wwr-maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Maven Clinic",
+      "position": "Manager, Payments & Reconciliation",
+      "location": "Remote",
+      "remote": true,
+      "salary": "$115,000 - $130,000",
+      "description": "Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-23T18:31:47+00:00",
+      "tags": [],
+      "companyIcon": ""
+    },
+    {
+      "id": "wwr-affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Affirm",
+      "position": "Analytics Lead, Full Stack",
+      "location": "Remote",
+      "remote": true,
+      "salary": "$145,000 - $205,000",
+      "description": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. We are seeking a highly motivated and analytical individual to join our Growth Analytics...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-23T06:02:30+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "Go",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "wwr-affirm-analytics-lead-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Affirm",
+      "position": "Analytics Lead, Full Stack",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Remote UK At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. We are seeking a highly motivated and analytical individual to join our Growth Analytics...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-23T06:02:20+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "Go",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "wwr-oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "Oddball",
       "position": "Senior Integration Engineer",
@@ -682,27 +815,6 @@
         "Claude Code",
         "Copilot",
         "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "BeyondTrust",
-      "position": "Principal Software Security Architect",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cyber security SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-21T18:31:16+00:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Azure",
-        "Kubernetes",
-        "Rails"
       ],
       "companyIcon": ""
     },
@@ -1173,7 +1285,7 @@
     {
       "id": "anth-5455627008",
       "company": "Anthropic",
-      "position": "Applied AI Architect, Public Sector (Federal Civilan)",
+      "position": "Applied AI Architect, Public Sector (Federal Civilian)",
       "location": "New York City, NY; San Francisco, CA; Washington, DC",
       "remote": false,
       "salary": "",
