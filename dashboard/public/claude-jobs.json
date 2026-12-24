@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T09:29:38.330471+00:00",
-  "totalJobs": 116,
+  "lastUpdated": "2026-12-24T09:51:20.341817+00:00",
+  "totalJobs": 112,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -194,44 +194,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "rok-remote-it-compliance-operations-lead-ethena-1139252",
-      "company": "Ethena",
-      "position": "IT & Compliance Operations Lead",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Who we are We’re Ethena, an AI platform that’s revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training, Hotline, and Analytics, our agents work together...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
-      "postedAt": "2026-12-19T02:20:08+00:00",
-      "tags": [],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-      "company": "Motorola Solutions",
-      "position": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-      "postedAt": "2026-12-18T13:40:09+00:00",
-      "tags": [
-        "TypeScript",
-        "Rust",
-        "Azure",
-        "Claude Code",
-        "Cursor",
-        "Copilot",
-        "Angular"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5510279008",
       "company": "Anthropic",
       "position": "Legal Operations Engineer",
@@ -404,31 +366,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "hn-50818380",
-      "company": "TalentGro Global",
-      "position": "Senior Full Stack Developer",
-      "location": "Zirakpur, India",
-      "remote": false,
-      "salary": "",
-      "description": "HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are, what you have built, your GitHub link and portfolio. TalentGro Global is an edtech company. We help schools, colleges and universities map each...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50818380",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50818380",
-      "postedAt": "2026-12-09T04:24:25+00:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Node.js",
-        "PostgreSQL",
-        "AWS",
-        "Docker",
-        "Claude Code",
-        "Redis"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5505465008",
       "company": "Anthropic",
       "position": "Staff+ Software Engineer, Multi-Agent Systems",
@@ -594,12 +531,12 @@
     },
     {
       "id": "hn-50740373",
-      "company": "*No longer accepting new applications*",
+      "company": "Via Agentic",
       "position": "AI Engineer",
-      "location": "On-site",
+      "location": "Los Angeles, CA (MUST BE BASED IN LA OR WILL NOT BE CONSIDERED AT THIS TIME",
       "remote": false,
-      "salary": "$120k–$190k",
-      "description": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first...",
+      "salary": "$120k–$160k",
+      "description": "We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or...",
       "applyUrl": "https://news.ycombinator.com/item?id=50740373",
       "source": "HackerNews",
       "sourceUrl": "https://news.ycombinator.com/item?id=50740373",
@@ -736,21 +673,6 @@
         "Java",
         "Angular"
       ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Maven Clinic",
-      "position": "Manager, Payments & Reconciliation",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$115,000 - $130,000",
-      "description": "Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-23T18:31:47+00:00",
-      "tags": [],
       "companyIcon": ""
     },
     {
