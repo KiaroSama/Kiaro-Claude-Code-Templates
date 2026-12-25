@@ -1,13 +1,29 @@
 {
-  "lastUpdated": "2026-12-24T09:51:20.341817+00:00",
-  "totalJobs": 112,
+  "lastUpdated": "2026-12-25T09:49:15.182519+00:00",
+  "totalJobs": 108,
   "sources": [
     "Anthropic",
     "HackerNews",
-    "RemoteOK",
-    "WeWorkRemotely"
+    "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-senior-people-operations-specialist-model-n-1139475",
+      "company": "Model N",
+      "position": "Senior People Operations Specialist",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
+      "postedAt": "2026-12-23T18:20:20+00:00",
+      "tags": [
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-incident-and-security-operations-lead-xsolla-1139389",
       "company": "Xsolla",
@@ -88,85 +104,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "rok-remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-      "company": "Thomson Reuters",
-      "position": "Sr. Automation QA Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to deliver...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-      "postedAt": "2026-12-21T04:40:09+00:00",
-      "tags": [
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Rust",
-        "AWS"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-ux-designer-marketing-gitlab-1139348",
-      "company": "GitLab",
-      "position": "Senior UX Designer, Marketing",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
-      "postedAt": "2026-12-21T01:40:08+00:00",
-      "tags": [
-        "Rust"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-      "company": "Guidewire",
-      "position": "Staff Engineer / Tech Lead- HazardHub",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industry’s most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. You’ll bring deep expertise in designing, architecting, building, and...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-      "postedAt": "2026-12-20T14:00:08+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "PostgreSQL",
-        "AWS",
-        "Kubernetes",
-        "Ruby",
-        "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-manager-product-design-ai-buildertrend-1139332",
-      "company": "Buildertrend",
-      "position": "Senior Manager, Product Design - AI",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Compensation: $180,000-$210,000 per year Location: United States – Remote or Omaha, NE - Hybrid The job: As Senior Manager, Product Design, AI at Buildertrend, you'll lead design for how builders work with AI agents. Agents will take on more of the work of running a construction business (drafting,...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
-      "postedAt": "2026-12-20T12:40:09+00:00",
-      "tags": [
-        "Rust",
-        "AWS"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5515771008",
@@ -648,30 +585,6 @@
         "Python",
         "AWS",
         "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "BeyondTrust",
-      "position": "Software Development Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Remote United Kingdom BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized for your growth,...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-25T06:01:16+00:00",
-      "tags": [
-        "TypeScript",
-        "Rust",
-        "AWS",
-        "Azure",
-        "Claude Code",
-        "Copilot",
-        "Java",
-        "Angular"
       ],
       "companyIcon": ""
     },
