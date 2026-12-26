@@ -1,12 +1,33 @@
 {
-  "lastUpdated": "2026-12-25T09:49:15.182519+00:00",
-  "totalJobs": 108,
+  "lastUpdated": "2026-12-26T09:21:06.812218+00:00",
+  "totalJobs": 109,
   "sources": [
     "Anthropic",
     "HackerNews",
-    "RemoteOK"
+    "RemoteOK",
+    "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "company": "GitLab",
+      "position": "Senior Revenue Analytics Analyst",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "postedAt": "2026-12-25T01:00:21+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "Claude Code",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-senior-people-operations-specialist-model-n-1139475",
       "company": "Model N",
@@ -40,25 +61,6 @@
         "GCP",
         "Kubernetes",
         "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-gtm-data-lead-clickhouse-1139375",
-      "company": "ClickHouse",
-      "position": "GTM Data Lead",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "postedAt": "2026-12-21T20:20:07+00:00",
-      "tags": [
-        "Python",
-        "AWS",
-        "Claude Code"
       ],
       "companyIcon": ""
     },
@@ -585,6 +587,25 @@
         "Python",
         "AWS",
         "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "wwr-duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "DuckDuckGo",
+      "position": "Senior Product Partnerships Manager (Remote within USA or Canada)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: USA (Remote) Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-27T13:20:42+00:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS"
       ],
       "companyIcon": ""
     },
