@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T09:45:35.538964+00:00",
-  "totalJobs": 111,
+  "lastUpdated": "2026-12-28T10:46:08.728769+00:00",
+  "totalJobs": 110,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -591,6 +591,32 @@
       "companyIcon": ""
     },
     {
+      "id": "wwr-beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "BeyondTrust",
+      "position": "Sr Software Development Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-29T18:31:47+00:00",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "Rust",
+        "PostgreSQL",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Docker",
+        "Claude Code",
+        "Angular"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "wwr-okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "company": "OKX",
       "position": "Senior AI Creative Innovator (Paid Ads)",
@@ -604,45 +630,6 @@
       "postedAt": "2026-11-29T06:01:44+00:00",
       "tags": [
         "Rust"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "HR à la carte",
-      "position": "Senior Word Press / WooCommerce Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$100,000–$130,000",
-      "description": "Headquarters: Kitchener, Ontario, Canada URL: https://hralacarte.ca Job Title Senior WordPress / WooCommerce Engineer Location Remote – Canada (EST Availability) Employment Type New, Full-Time Permanent position Compensation $100,000–$130,000 CAD annually, plus 5% employer retirement matching and...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-28T08:40:49+00:00",
-      "tags": [
-        "JavaScript",
-        "Claude Code",
-        "Copilot",
-        "MySQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "DuckDuckGo",
-      "position": "Senior Product Partnerships Manager (Remote within USA or Canada)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: USA (Remote) Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-27T13:20:42+00:00",
-      "tags": [
-        "Rust",
-        "Go",
-        "AWS"
       ],
       "companyIcon": ""
     },
