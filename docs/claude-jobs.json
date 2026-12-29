@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T10:46:08.728769+00:00",
-  "totalJobs": 110,
+  "lastUpdated": "2026-12-29T10:23:09.093308+00:00",
+  "totalJobs": 109,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -613,23 +613,6 @@
         "Docker",
         "Claude Code",
         "Angular"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "company": "OKX",
-      "position": "Senior AI Creative Innovator (Paid Ads)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Remote Roles - APAC Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions of access to crypto trading and decentralized...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "postedAt": "2026-11-29T06:01:44+00:00",
-      "tags": [
-        "Rust"
       ],
       "companyIcon": ""
     },
