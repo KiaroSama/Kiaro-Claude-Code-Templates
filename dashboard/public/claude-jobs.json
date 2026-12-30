@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T10:23:09.093308+00:00",
-  "totalJobs": 109,
+  "lastUpdated": "2026-12-30T10:13:23.471200+00:00",
+  "totalJobs": 110,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,51 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-analyst-relations-manager-rubrik-job-board-1139565",
+      "company": "Rubrik Job Board",
+      "position": "Analyst Relations Manager",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Analyst Relations Manager, Identity & Agentic Our focus is on people who produce extraordinary results. We need individuals who are comfortable in ambiguity and energized by a challenge. If you have limitless drive and like to win, we want to talk to you. We're looking for an Analyst Relations...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+      "postedAt": "2026-12-29T04:48:49+00:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "company": "PDI Technologies",
+      "position": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By “Connecting Convenience” across the globe, we empower businesses to increase productivity, make more informed...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "postedAt": "2026-12-28T12:40:21+00:00",
+      "tags": [
+        "React",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "AWS",
+        "Docker",
+        "Claude Code",
+        "Cursor",
+        "Copilot",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-senior-revenue-analytics-analyst-gitlab-1139522",
       "company": "GitLab",
@@ -41,25 +86,6 @@
       "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
       "postedAt": "2026-12-23T18:20:20+00:00",
       "tags": [
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-incident-and-security-operations-lead-xsolla-1139389",
-      "company": "Xsolla",
-      "position": "Incident and Security Operations Lead",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About You: We are looking for an Incident and Security Operations Lead who is operationally driven, collaborative, analytical, and a strong communicator to join our Global Technical Operations (GTO) team. The best candidate will thrive in a fast-paced, highly collaborative and dynamic setting. They...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
-      "postedAt": "2026-12-22T00:20:06+00:00",
-      "tags": [
-        "GCP",
-        "Kubernetes",
         "Copilot"
       ],
       "companyIcon": ""
@@ -591,28 +617,20 @@
       "companyIcon": ""
     },
     {
-      "id": "wwr-beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "id": "wwr-beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "BeyondTrust",
-      "position": "Sr Software Development Engineer",
+      "position": "Staff Software Development Engineer - Windows Endpoint",
       "location": "Remote",
       "remote": true,
       "salary": "",
-      "description": "Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Remote Canada | Remote United States Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected. We take care of our employees so they can take care of our...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-29T18:31:47+00:00",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-30T18:34:12+00:00",
       "tags": [
-        "TypeScript",
-        "Python",
         "Rust",
-        "PostgreSQL",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker",
-        "Claude Code",
-        "Angular"
+        "Claude Code"
       ],
       "companyIcon": ""
     },
