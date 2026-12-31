@@ -1,13 +1,75 @@
 {
-  "lastUpdated": "2026-12-30T10:13:23.471200+00:00",
-  "totalJobs": 110,
+  "lastUpdated": "2026-12-31T10:08:54.818476+00:00",
+  "totalJobs": 112,
   "sources": [
     "Anthropic",
     "HackerNews",
-    "RemoteOK",
-    "WeWorkRemotely"
+    "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-insider-threat-investigator-robinhood-1139587",
+      "company": "Robinhood",
+      "position": "Insider Threat Investigator",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-insider-threat-investigator-robinhood-1139587",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-insider-threat-investigator-robinhood-1139587",
+      "postedAt": "2026-12-30T00:15:03+00:00",
+      "tags": [
+        "Go",
+        "AWS",
+        "Vue.js"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-lead-salesforce-developer-fundingo-1139586",
+      "company": "Fundingo",
+      "position": "Lead Salesforce Developer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "ABOUT THE ROLE Fundingo is a loan servicing platform built natively on Salesforce. Our customers are lenders and loan servicers who use Fundingo to run their day-to-day operations. Our delivery team works directly with those customers, building custom implementations, integrations, and data...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+      "postedAt": "2026-12-30T00:00:23+00:00",
+      "tags": [
+        "Go",
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-founding-software-engineer-neuroscale-ai-1139578",
+      "company": "Neuroscale AI",
+      "position": "Founding Software Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "postedAt": "2026-12-29T16:01:06+00:00",
+      "tags": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Rust",
+        "PostgreSQL",
+        "AWS",
+        "Claude Code",
+        "Cursor",
+        "Redis"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-analyst-relations-manager-rubrik-job-board-1139565",
       "company": "Rubrik Job Board",
@@ -612,24 +674,6 @@
         "TypeScript",
         "Python",
         "AWS",
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "BeyondTrust",
-      "position": "Staff Software Development Engineer - Windows Endpoint",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Remote Canada | Remote United States Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected. We take care of our employees so they can take care of our...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-30T18:34:12+00:00",
-      "tags": [
-        "Rust",
         "Claude Code"
       ],
       "companyIcon": ""
