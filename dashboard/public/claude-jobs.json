@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T10:36:53.682826+00:00",
+  "lastUpdated": "2027-01-02T09:51:17.105777+00:00",
   "totalJobs": 120,
   "sources": [
     "Anthropic",
@@ -8,6 +8,30 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "company": "VetsEZ",
+      "position": "Applied AI Solution Architect (Remote Opportunity)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "We are currently looking for an Applied AI Solution Architect for a 100% remote position supporting a large federal government healthcare modernization project. This role designs, develops, and operationalizes AI-powered solutions across the Department of Veterans Affairs (VA) CCDSO portfolio. The...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "postedAt": "2026-12-31T20:45:02+00:00",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "Rust",
+        "AWS",
+        "Azure",
+        "Claude Code",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-sr-manager-core-operations-samsara-1139615",
       "company": "Samsara",
@@ -553,6 +577,48 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
+      "id": "wwr-beyondtrust-software-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "BeyondTrust",
+      "position": "Software Development Manager",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-12-03T18:32:18+00:00",
+      "tags": [
+        "React",
+        "JavaScript",
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Angular"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "wwr-gitlab-data-scientist-enterprise-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "GitLab",
+      "position": "Data Scientist, Enterprise Analytics",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-12-03T18:31:18+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "wwr-docker-senior-principal-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "Docker",
       "position": "Senior Principal Forward Deployed Engineer",
@@ -659,32 +725,6 @@
       "companyIcon": ""
     },
     {
-      "id": "wwr-sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Sezzle",
-      "position": "Senior Database Reliability Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$5,000 - $9,500",
-      "description": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-12-03T06:02:48+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Python",
-        "Rust",
-        "Go",
-        "PostgreSQL",
-        "AWS",
-        "Kubernetes",
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "hn-50740373",
       "company": "Via Agentic",
       "position": "AI Engineer",
@@ -739,50 +779,6 @@
         "Rust",
         "Node.js",
         "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Carrot",
-      "position": "Software Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$98,000-$120,000",
-      "description": "Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-12-02T18:32:55+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Rust",
-        "Go",
-        "AWS",
-        "Azure",
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Bounteous",
-      "position": "AEM Front End Architect",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-12-02T18:20:21+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "AWS",
-        "Cursor"
       ],
       "companyIcon": ""
     },
